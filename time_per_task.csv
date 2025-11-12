@@ -1,0 +1,5 @@
+task_type,duration_min
+model_training,120.0
+feature_engineering,60.0
+documentation,45.0
+data_cleanup,35.0

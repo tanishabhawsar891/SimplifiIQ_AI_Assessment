@@ -1,0 +1,7 @@
+user,task_type,start,duration_min
+aisha,data_cleanup,2025-10-18 09:10:12,35
+tanisha,model_training,2025-10-18 10:00:00,120
+aisha,documentation,2025-10-19 11:00:00,45
+urvashi,data_cleanup,2025-10-20 09:30:00,NaN
+tanisha,model_training,2025-10-20 14:00:00,-15
+vedika,feature_engineering,2025-10-21 10:15:00,60

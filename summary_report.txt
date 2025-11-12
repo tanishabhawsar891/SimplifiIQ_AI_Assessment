@@ -1,0 +1,10 @@
+Top 3 tasks:
+task_type,duration_min
+model_training,120.0
+feature_engineering,60.0
+documentation,45.0
+
+Invalid rows:
+user,task_type,start,duration_min,start_parsed,valid
+urvashi,data_cleanup,2025-10-20 09:30:00,,2025-10-20 09:30:00,False
+tanisha,model_training,2025-10-20 14:00:00,-15.0,2025-10-20 14:00:00,False

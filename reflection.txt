@@ -1,0 +1,9 @@
+Reflection — SimplifiIQ Assessment
+
+I completed both Part A and Part B of the SimplifiIQ AI Research Intern Assessment.
+
+In Part A, I developed a Python script named analyze_logs.py that reads task data from a CSV file, validates it, handles missing or incorrect entries, and calculates the total time spent by each user and each task type. The script also identifies invalid rows and creates a summary report. I used pandas functions like groupby, to_csv, and to_datetime to perform data aggregation and cleaning.
+
+In Part B, I created scrape_summarize.py, which reads a list of URLs, fetches their web content using the requests library, extracts titles and meta descriptions with BeautifulSoup, and generates short summaries for each page. The output is saved in scrape_summary.csv. I also added support for using an API key from a .env file for AI-based summarization and implemented a fallback summary in case the API is not available.
+
+Challenges faced included handling pages that block scraping and managing missing or invalid CSV values. I solved these by adding User-Agent headers, polite delays, and safe parsing methods. This project helped me strengthen my understanding of Python data handling, automation, and clean coding practices.
